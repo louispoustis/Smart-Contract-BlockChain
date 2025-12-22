@@ -10,11 +10,6 @@ contract MedicalRecordNFT is ERC721, Ownable {
 
     constructor() ERC721("Medical Record", "MEDREC") Ownable(msg.sender) {}
 
-    /**
-     * @dev Mint un dossier médical pour un patient
-     * Chaque patient ne peut avoir qu’un seul NFT
-     */
-    function mint(address patient) external onlyOwner returns (uint256) {
         require(balanceOf(patient) == 0, "Patient already has a record");
 
         _tokenIdCounter++;
@@ -24,9 +19,6 @@ contract MedicalRecordNFT is ERC721, Ownable {
         return tokenId;
     }
 
-    /**
-     * @dev Soulbound : empêche tout transfert
-     */
     function _update(
         address to,
         uint256 tokenId,
