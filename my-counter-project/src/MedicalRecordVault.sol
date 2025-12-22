@@ -1,10 +1,6 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.19;
 
-/// @title MedicalRecordVault
-/// @notice Stockage sécurisé de hashes de dossiers médicaux pour un patient.
-/// @dev Les données médicales NE SONT PAS stockées, uniquement des hashes.
-
 contract MedicalRecordVault {
     address public admin;
 
