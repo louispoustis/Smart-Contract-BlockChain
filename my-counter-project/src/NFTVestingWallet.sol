@@ -22,9 +22,6 @@ contract NFTVestingWallet is ReentrancyGuard {
         nft = IERC721(nftAddress);
     }
 
-    /**
-     * @dev Seul le propriétaire du NFT (le patient) peut accorder un accès
-     */
     function grantAccess(
         uint256 tokenId,
         address beneficiary,
@@ -44,9 +41,6 @@ contract NFTVestingWallet is ReentrancyGuard {
         );
     }
 
-    /**
-     * @dev Seul le propriétaire du NFT peut révoquer un accès
-     */
     function revokeAccess(uint256 tokenId, uint256 index) external nonReentrant {
         require(nft.ownerOf(tokenId) == msg.sender, "Not NFT owner");
 
@@ -54,9 +48,6 @@ contract NFTVestingWallet is ReentrancyGuard {
         sched.revoked = true;
     }
 
-    /**
-     * @dev Vérifie si une adresse a actuellement accès au dossier
-     */
     function hasAccess(
         uint256 tokenId,
         address beneficiary
