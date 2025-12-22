@@ -35,9 +35,6 @@ contract MedicalConsentWallet is Ownable, ReentrancyGuard {
         medicalNFT = MedicalRecordNFT(nftAddress);
     }
 
-    /**
-     * @dev Seul le propriétaire du NFT peut donner accès
-     */
     function grantAccess(
         uint256 tokenId,
         address medicalActor,
