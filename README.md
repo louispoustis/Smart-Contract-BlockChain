@@ -13,8 +13,8 @@ Des tests automatisés pour assurer la fiabilité des contrats
 
 Le projet est écrit en Solidity, avec des scripts de déploiement et des tests pour valider le fonctionnement des contrats.
 
-📂 Structure des fichiers
-1️⃣ Contrats principaux (*.sol)
+Structure des fichiers
+Contrats principaux (*.sol)
 
 Ces fichiers contiennent la logique principale du projet.
 
@@ -24,7 +24,7 @@ MedicalConsentWallet.sol	Contrat gérant les consentements des patients pour la 
 MedicalRecordNFT.sol	NFT représentant un dossier médical individuel. Chaque NFT contient les métadonnées liées aux patients.
 MedicalRecordVault.sol	Contrat “vault” sécurisant le stockage et l’accès aux NFTs médicaux.
 NFTVestingWallet.sol	Contrat de vesting pour les NFTs, permettant de libérer progressivement certains NFTs selon des conditions de temps ou événements.
-2️⃣ Tests (*.t.sol)
+Tests (*.t.sol)
 
 Ces fichiers contiennent les tests unitaires pour valider les contrats.
 
@@ -32,8 +32,7 @@ Fichier	Description
 Counter.t.sol	Test du contrat Counter.sol. Vérifie les fonctions de comptage.
 MedicalConsent.t.sol	Test du contrat MedicalConsentWallet.sol. Vérifie que les consentements sont correctement gérés.
 MedicalRecordVault.t.sol	Test du contrat MedicalRecordVault.sol. Vérifie l’accès sécurisé aux NFTs.
-NFTVestingWallet.t.sol	Test du contrat NFTVestingWallet.sol. Vérifie le bon fonctionnement du vesting des NFTs.
-3️⃣ Scripts de déploiement (Deploy*.s.sol)
+NFTVestingWallet.t.sol	Test du contrat NFTVestingWallet.sol. Vérifie le bon fonctionnement du vesting des NFTs.Scripts de déploiement (Deploy*.s.sol)
 
 Ces fichiers contiennent les scripts pour déployer les contrats sur une blockchain locale ou testnet.
 
@@ -42,7 +41,7 @@ Deploy.s.sol	Script général de déploiement pour tous les contrats principaux.
 DeployMedicalNFT.s.sol	Script spécifique pour déployer le contrat MedicalRecordNFT.sol.
 DeployNFTSystem.s.sol	Script pour déployer le système complet de gestion de NFTs médicaux et consentements.
 DeployNFTVestingWallet.s.sol	Script pour déployer le contrat NFTVestingWallet.sol.
-⚙️ Fonctionnement global
+Fonctionnement global
 
 Création de NFTs médicaux
 
