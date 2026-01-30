@@ -3,7 +3,7 @@ Etudiant : Louis Poustis
 CYBER 3 , Groupe B
 
 Smart Contract NFT System
-📝 Description du projet
+Description du projet
 
 Ce projet implémente un système de NFTs médicaux et de vesting, permettant de gérer :
 Les dossiers médicaux sous forme de NFTs
